@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jadi Kios Mitra Toko Pupuk — Akurasi Pupuk</title>
+<meta name="description" content="Daftarkan kios pupuk Anda sebagai mitra Toko Pupuk di aplikasi Akurasi Pupuk. Pesanan dari petani masuk ke WhatsApp kios. Gratis 3 bulan pertama.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rizal282.github.io/mitra/">
+<meta property="og:title" content="Daftarkan kios pupuk Anda sebagai mitra Toko Pupuk">
+<meta property="og:description" content="Pesanan dari petani pengguna Akurasi Pupuk masuk ke WhatsApp kios. Gratis 3 bulan pertama, tanpa kewajiban.">
+<meta property="og:image" content="https://rizal282.github.io/mitra/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#163A1F">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --hijau-tua:#163A1F; --hijau:#23562F; --hijau-muda:#E3EDE0; --aksen:#6BBF59;
+    --latar:#F6F7F2; --teks:#1B1F1A; --teks-2:#4F574B; --garis:#DADFD4;
+    --kuning:#FFD65A; --peringatan:#FDF1DC; --peringatan-teks:#6B4100;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--teks);background:var(--latar);line-height:1.55;font-size:16px}
+  a{color:var(--hijau)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{background:var(--hijau-tua);color:#fff;padding:28px 0 36px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand img{width:48px;height:48px;border-radius:12px;background:#fff}
+  .brand b{display:block;font-size:19px;font-weight:800}
+  .brand span{font-size:13px;color:#CFE3C9}
+  .badge{display:inline-block;margin-top:22px;background:var(--kuning);color:var(--hijau-tua);font-size:12px;font-weight:800;letter-spacing:.4px;padding:6px 12px;border-radius:999px}
+  h1{font-size:clamp(28px,6.5vw,40px);line-height:1.15;letter-spacing:-.5px;margin:14px 0 12px;font-weight:800}
+  header p{margin:0;color:#DCEBD6;font-size:16px}
+  .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid transparent}
+  .btn-utama{background:var(--kuning);color:var(--hijau-tua)}
+  .btn-wa{background:transparent;color:#fff;border-color:#fff}
+  .btn-wa.gelap{color:var(--hijau);border-color:var(--hijau)}
+  .btn:focus-visible{outline:3px solid var(--aksen);outline-offset:2px}
+  section{padding:32px 0 0}
+  h2{font-size:15px;letter-spacing:.6px;color:var(--hijau);margin:0 0 14px;font-weight:800;text-transform:uppercase}
+  .langkah{display:grid;gap:12px}
+  .kartu{background:#fff;border:1px solid var(--garis);border-radius:14px;padding:16px}
+  .langkah .kartu{display:flex;gap:14px;align-items:flex-start}
+  .no{flex:none;width:32px;height:32px;border-radius:50%;background:var(--hijau);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+  .kartu b{display:block;font-size:16px;margin-bottom:2px}
+  .kartu small{display:block;font-size:14px;color:var(--teks-2)}
+  ul.cek{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  ul.cek li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px}
+  ul.cek svg{flex:none;margin-top:3px}
+  .gratis{background:var(--kuning);border-radius:16px;padding:18px 20px;margin-top:18px}
+  .gratis b{display:block;font-size:24px;color:var(--hijau-tua);font-weight:800;letter-spacing:-.3px}
+  .gratis span{font-size:14.5px;color:#3A3200}
+  .dua{display:grid;gap:12px}
+  .siapkan{background:var(--hijau-muda);border-radius:14px;padding:16px}
+  .nonsub{background:var(--peringatan);border:1px solid #EBC98A;border-radius:14px;padding:16px;color:#4A3200}
+  .siapkan b,.nonsub b{display:block;font-size:14px;letter-spacing:.3px;margin-bottom:6px}
+  .siapkan b{color:var(--hijau)} .nonsub b{color:var(--peringatan-teks)}
+  .jujur{font-size:14.5px;color:var(--teks-2);background:#fff;border-left:4px solid var(--aksen);padding:12px 14px;border-radius:0 10px 10px 0;margin:0}
+  .akhir{background:var(--hijau-tua);color:#fff;border-radius:18px;padding:24px 20px;margin-top:32px}
+  .akhir h2{color:#CFE3C9}
+  .akhir p{margin:0 0 4px;color:#DCEBD6}
+  details{background:#fff;border:1px solid var(--garis);border-radius:12px;padding:12px 16px}
+  details+details{margin-top:8px}
+  summary{cursor:pointer;font-weight:700}
+  details p{margin:8px 0 0;font-size:15px;color:var(--teks-2)}
+  footer{padding:32px 0 40px;font-size:13.5px;color:var(--teks-2);text-align:center}
+  footer a{color:var(--teks-2)}
+  @media (min-width:640px){
+    .langkah{grid-template-columns:repeat(3,1fr)}
+    .langkah .kartu{flex-direction:column}
+    .dua{grid-template-columns:1fr 1fr}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <img src="logo.png" alt="Logo Akurasi Pupuk" width="48" height="48">
+      <div><b>Akurasi Pupuk</b><span>Rating 4,7 di Google Play · 1.000+ unduhan</span></div>
+    </div>
+    <span class="badge">PROGRAM KIOS MITRA PERTAMA</span>
+    <h1>Petani di sekitar kios Anda sudah tahu pupuk yang mereka butuhkan. Biarkan mereka memesan ke Anda.</h1>
+    <p>Akurasi Pupuk adalah aplikasi Android untuk menghitung dosis pupuk per tanaman, jadwal pemupukan, dan racikan pupuk. Kami sedang menyiapkan fitur <b style="color:#fff">Toko Pupuk</b> dan mengundang kios-kios pertama untuk bergabung sebagai mitra.</p>
+    <div class="cta">
+      <a class="btn btn-utama js-daftar" href="#daftar">Daftarkan kios saya</a>
+      <a class="btn btn-wa js-wa" href="#" target="_blank" rel="noopener">Tanya lewat WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <h2>Cara kerjanya</h2>
+    <div class="langkah">
+      <div class="kartu"><span class="no">1</span><div><b>Petani mencari pupuk di aplikasi</b><small>Dari hasil hitung dosis, atau lewat tombol Cari kios di halaman informasi pupuk.</small></div></div>
+      <div class="kartu"><span class="no">2</span><div><b>Kios mitra terdekat muncul</b><small>Lengkap dengan alamat, jarak, dan daftar harga pupuk kios Anda.</small></div></div>
+      <div class="kartu"><span class="no">3</span><div><b>Pesanan masuk ke WhatsApp kios</b><small>Pembayaran dan pengantaran tetap diatur langsung oleh kios.</small></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Keuntungan untuk kios</h2>
+    <ul class="cek">
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#23562F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Pembeli baru</b> dari petani di sekitar kios, bukan hanya langganan lama.</span></li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#23562F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Pesanan sudah jelas</b> jenis dan jumlahnya, dari hasil hitung atau pencarian pupuk di aplikasi.</span></li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#23562F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Tidak perlu aplikasi baru.</b> Pesanan masuk lewat WhatsApp seperti biasa.</span></li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#23562F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Laporan bulanan</b> berapa petani yang menghubungi kios lewat aplikasi.</span></li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#23562F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Data kios kami yang input.</b> Cukup kirim daftar pupuk dan harga.</span></li>
+    </ul>
+    <div class="gratis">
+      <b>Gratis 3 bulan pertama</b>
+      <span>Tanpa biaya dan tanpa kewajiban. Setelah 3 bulan, Bapak/Ibu bebas memilih lanjut atau berhenti.</span>
+    </div>
+  </section>
+
+  <section>
+    <div class="dua">
+      <div class="siapkan">
+        <b>YANG PERLU DISIAPKAN</b>
+        Nama dan alamat kios · Nomor WhatsApp · Daftar pupuk nonsubsidi dan harganya · Jangkauan antar, dan apakah bersedia kirim ke luar kota
+      </div>
+      <div class="nonsub">
+        <b>KHUSUS PUPUK NONSUBSIDI</b>
+        Pupuk bersubsidi tidak dijual lewat aplikasi dan tetap ditebus di kios resmi penyalur sesuai aturan.
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="jujur">Fitur Toko Pupuk sedang kami siapkan. Kios yang mendaftar sekarang akan menjadi mitra pertama dan kami hubungi lebih dulu sebelum fitur dirilis.</p>
+  </section>
+
+  <section>
+    <h2>Pertanyaan umum</h2>
+    <details><summary>Apakah ada biaya untuk bergabung?</summary><p>Tidak ada biaya selama 3 bulan pertama. Sebelum masa gratis berakhir, kami akan menghubungi Bapak/Ibu untuk menjelaskan pilihan selanjutnya. Bapak/Ibu bebas berhenti kapan saja.</p></details>
+    <details><summary>Bagaimana pembayaran dari petani?</summary><p>Pembayaran dan pengantaran diatur langsung antara kios dan petani lewat WhatsApp. Uang tidak melewati aplikasi.</p></details>
+    <details><summary>Bagaimana kalau harga pupuk berubah?</summary><p>Cukup kirim daftar harga terbaru ke WhatsApp kami, dan kami yang memperbaruinya di aplikasi.</p></details>
+    <details><summary>Apakah kios harus mengantar pesanan?</summary><p>Tidak wajib. Bapak/Ibu sendiri yang menentukan jangkauan antar, atau petani mengambil langsung di kios.</p></details>
+  </section>
+
+  <section id="daftar" class="akhir">
+    <h2>Daftar sebagai kios mitra</h2>
+    <p>Isi formulir pendaftaran sekitar 5 menit. Setelah kami periksa, kios Anda akan kami hubungi lewat WhatsApp.</p>
+    <div class="cta">
+      <a class="btn btn-utama js-daftar" href="#" target="_blank" rel="noopener">Isi formulir pendaftaran</a>
+      <a class="btn btn-wa js-wa" href="#" target="_blank" rel="noopener">Tanya lewat WhatsApp</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <p><a href="https://play.google.com/store/apps/details?id=com.apdev.akurasipupuk" target="_blank" rel="noopener">Unduh Akurasi Pupuk di Google Play</a></p>
+  <p>Rizal Ramdani · DRD Digital Dev · <a href="mailto:rizalarya1@gmail.com">rizalarya1@gmail.com</a></p>
+  <p><a href="https://rizal282.github.io/privacy-policy-akurasi-pupuk/">Kebijakan Privasi</a></p>
+</footer>
+
+<script>
+  // ===== Ubah dua nilai ini =====
+  // 1. Link Google Form pendaftaran kios. Selama masih kosong, tombol Daftar membuka WhatsApp.
+  const FORM_URL = '';
+  // 2. Nomor WhatsApp bisnis, format internasional tanpa + (62...).
+  const WA_NUMBER = '6289604779312';
+  // ==============================
+
+  const pesanWa = 'Halo, saya pemilik kios pupuk dan ingin tahu lebih lanjut tentang program kios mitra Toko Pupuk Akurasi Pupuk.';
+  const waUrl = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(pesanWa);
+  const pesanDaftar = 'Halo, saya ingin mendaftarkan kios pupuk saya sebagai mitra Toko Pupuk Akurasi Pupuk.';
+  const daftarUrl = FORM_URL || ('https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(pesanDaftar));
+
+  document.querySelectorAll('.js-wa').forEach(a => { a.href = waUrl; });
+  document.querySelectorAll('.js-daftar').forEach(a => {
+    // Tombol di bagian atas cukup menggulir ke bagian pendaftaran.
+    if (a.getAttribute('href') === '#daftar') return;
+    a.href = daftarUrl;
+  });
+</script>
+</body>
+</html>
